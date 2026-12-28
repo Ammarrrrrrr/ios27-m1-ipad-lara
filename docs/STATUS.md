@@ -6,7 +6,7 @@ Last updated: 2026-12-29.
 
 | Target | Source state | Build state | Device test |
 |---|---|---|---|
-| lara v1.0.31 standalone | PTOV port + bundled profile/kernelcache deployment applied | Rebuilt; SHA `a9ea713a…` (48,807,598 B) | **Pending** |
+| lara v1.0.31 standalone | PTOV port + bundled profile/kernelcache deployment applied | Recompiled 2026-12-29 with Xcode 26.3 / iOS 26.2 SDK; IPA SHA `a9ea713a…` (48,807,598 B); binary SHA `2bdd078a…` (arm64e, unsigned, byte-identical to the prior v1.0.31 build); attached to release `v1.0.31-ipad13_4-24A446` | **Pending** |
 | Filza (`FilzaLara-v31.ipa`) | lara v1.0.31 `libkrw.m` with PTOV; adapter, token cache, panel/bridge | Rebuilt; IPA SHA `9ad51a65…`, dylib SHA `1124ae2d…` | **Pending** |
 | Cyanide (`Cyanide-lara-v31.ipa`) | lara backend + v1.0.31 `libkrw` with PTOV | Rebuilt; IPA SHA `77fa31a8…` | **Pending** |
 
@@ -36,6 +36,13 @@ The full working log was not saved as a file in this workspace; those are the ke
 - Filza and Cyanide embed the earlier signed `iPad13,4` profile (`9e482d93…`), matching their generated `lara_embedded_data.m` (`38f4f632…`). The standalone lara asset uses the newer signed revision (`6b3b592b…`); both target the same machine/build and differ in `generated_at` and signature.
 
 ## Current local artifacts
+
+Release: https://github.com/Ammarrrrrrr/ios27-m1-ipad-lara/releases/tag/v1.0.31-ipad13_4-24A446
+
+The release asset `lara-f2-v1.0.31-ipad13_4-24A446.ipa` is the standalone lara
+v1.0.31 build, unsigned for SideInstaller. It bundles the signed profile
+(`6b3b592b…`) and kernelcache (`6a7f75c0…`). Rebuilt binary SHA-256:
+`2bdd078ab080fdd9632267154406cdd568c4cb6b7798cd0f8fc9b58c28655f3e`.
 
 From `/Users/ammar/ios27-lab/work/lara-f2-patched`:
 

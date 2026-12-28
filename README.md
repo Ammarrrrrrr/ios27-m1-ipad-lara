@@ -2,6 +2,9 @@
 
 M1 iPad port and integration work around **lara v1.0.31**: PTOV aperture/canonicalization fixes for wide-VA 42-bit kernels, plus lara-backed Filza and Cyanide builds.
 
+**Repository:** https://github.com/Ammarrrrrrr/ios27-m1-ipad-lara  
+**Release:** [v1.0.31-ipad13_4-24A446](https://github.com/Ammarrrrrrr/ios27-m1-ipad-lara/releases/tag/v1.0.31-ipad13_4-24A446) (unsigned lara IPA for SideInstaller)
+
 **Status snapshot:** 2026-12-29
 
 > **Current state**
