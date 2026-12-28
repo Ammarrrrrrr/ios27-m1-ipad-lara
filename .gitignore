@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Build/packaging outputs and generated sources
+*.ipa
+*.deb
+*.dylib
+*.log
+build/
+DerivedData/
+.theos/
+packages/
+lara_embedded_data.m
+
+# Older/unrelated local working trees and large downloads
+/FilzaJailed27/
+/downloads/
+/lara-f2/
+/tools/
+/research/
+/ROADMAP.md
+
+# Device captures: only the signed profile and its README are tracked
+/lara-device-logs/*
+!/lara-device-logs/README.md
+!/lara-device-logs/iPad13,4-24A446.signed.v4.json
